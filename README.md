@@ -1,4 +1,5 @@
-# bootm8-ip6
+![bootm8 logo](logo/bootm8.png)
+# bootm8
 
 A tethered boot & SSH ramdisk tool for the **iPhone 6 (A8)**, built on the [checkm8](https://github.com/axi0mX/ipwndfu) bootrom exploit. Puts the device into DFU mode, sends a custom boot chain over USB, and optionally drops you into a root SSH shell on a ramdisk.
 
